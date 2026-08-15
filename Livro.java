@@ -1,26 +1,22 @@
 package exerciciopoo;
 
-public class Livro {
-    private String autor;
-    private String titulo;
+public class Livro implements Calculavel{
 
-    public String getAutor() {
-        return autor;
-    }
-    public void setAutor(String autor) {
-        this.autor = autor;
-    }
-    public String getTitulo() {
-        return titulo;
-    }
-    public void setTitulo(String titulo) {
-        this.titulo = titulo;
+    @Override
+    public double calcularPrecoFinal() {
+        double preco = 200;
+        double porcentagem = 12;
+        double taxa = 0;
+        double desconto = 0;
+
+        desconto = preco*(porcentagem/100);
+        preco -= desconto;
+        taxa = preco*(porcentagem/100);
+        preco += taxa;
+
+        return preco;
     }
 
-    public void exibirDetalher(){
-        System.out.println(autor);
-        System.out.println(titulo);
-    }
 
     
 }

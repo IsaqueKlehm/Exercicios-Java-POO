@@ -2,10 +2,10 @@ package exerciciopoo;
 
 public class NumerosPrimos {
     public boolean verificarPrimalidade(int numero){
-        if(numero <= 1){
+        if (numero <= 1){
             return false;
         }
-        for (int i = 2; i*i <= numero; i++){ // vai testar a raiz quadrada
+        for (int i = 2; i*i <= numero; i++){
             if (numero % i == 0){
                 return false;
             }
@@ -14,10 +14,10 @@ public class NumerosPrimos {
     }
 
     public void listarPrimos(int limiteSuperior){
-        System.out.println("Números Primos até " +limiteSuperior + ": ");
+        System.out.print("Números Primos até " +limiteSuperior + ": ");
         for (int i = 2; i<= limiteSuperior; i++){
             if (verificarPrimalidade(i)){
-                System.out.println(i +" ");
+                System.out.print(i +" ");
             }
         }
         System.out.println();

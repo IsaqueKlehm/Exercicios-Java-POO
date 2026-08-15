@@ -1,7 +1,7 @@
 package exerciciopoo;
 
 public class VerificadorPrimo extends NumerosPrimos{
-    public void vrificarSeEhPrimo(int numero){
+    public void verificarSeEhPrimo(int numero){
         if (verificarPrimalidade(numero)){
             System.out.println(numero + " é primo");
         }else{

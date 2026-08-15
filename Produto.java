@@ -1,8 +1,8 @@
 package exerciciopoo;
 
-public class Produto {
+public class Produto implements Vendaval{
     private String nome;
-    private double preco;
+    private double precoUnitario;
 
     public String getNome() {
         return nome;
@@ -10,17 +10,22 @@ public class Produto {
     public void setNome(String nome) {
         this.nome = nome;
     }
-    public double getPreco() {
-        return preco;
+    public double getPrecoUnitario() {
+        return precoUnitario;
     }
-    public void setPreco(double preco) {
-        this.preco = preco;
+    public void setPrecoUnitario(double precoUnitario) {
+        this.precoUnitario = precoUnitario;
     }
 
-    public double aplicarDesconto(double desconto){
-        desconto=preco*(desconto/100);
-        return desconto;
+    @Override
+    public void aplicarDesconto(double prcentualDesconto) {
+        precoUnitario -= precoUnitario*(prcentualDesconto/100);
+        System.out.println("Preço Unitario com Desconto"+precoUnitario);
     }
+
+    
+
+    
 
 
 
